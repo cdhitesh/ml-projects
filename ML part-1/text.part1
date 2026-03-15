@@ -1,0 +1,65 @@
+In , supervised learning there are usually input and output given on the basis of which . we, have to predict the future outcomes by the traing of previous given data . 
+But , the training of a model are done using various methords and there , methords are knows as alogrithms .
+
+Unsupervised learning we dont have to predict anything we just have to observe the pattern . Input output data is also  give in this type .
+Ex:- suppose in a huge dataset like google chrome , if we search virat kholi the clustter of virat kholi related data are coming within the same cluster . here, also we will get the data but we are not going to predict anything we will just find patterns , groups similar iteams , reduce complixity , spot outliers.
+We are using Unsupervised learning in supervised learning to predict the data . 
+
+Reinforcement learning :- Reinforcement learning is like training a dog . you dont teach it everything directly - instead , you reward good behaviour and ignore or punish bad actions . 
+over time , the dog learns what actions give it treats . thats the core idea of RL -  learning by trial and error .
+
+What is eda - exploratory data analysis .
+
+Lets , first see the steps involve in making a ML model .
+1 - Problem definition         2- Data collection             3- Exploratory Data Analsis     
+4- Data preprocessing/cleaning .     5 - Feature Selection and engineering     6- split the dataset 
+7- Model Selection             8- Model Traing              9- Model Evaluation 
+10 - Hyperparameter Tuning     11- Model Testing / Validation . 
+
+
+DATA CLEANING :-
+1- Drop missing rows and columns .
+ for numerical data - mean/median 
+ adv . regration and other algorithm .
+
+2- Remove duplicates .
+
+3- Fix data types .
+   convert wrong types . like 12/05/2025 to date .
+
+4- Handle inconsistent Categories .
+   Yes , yes , Y to one form .
+
+5- Detect and Handle Outliers .
+   Use boxplots , iqr , or z-score .
+   Handled by - Removing (if clearly wrong)
+                Capping (eg . to 95% percentile)
+
+6- Fix Logical or Domain Errror 
+   Ex - -5 age . not exist .
+
+
+DATA PREPROCESSING 
+Data preprocessing is about transforming vaild data into a usable format .
+
+1- Encoding Categorical Variables 
+   Convert text labels (like male , yes , southeast into numbers) .
+Two common methods 
+- Lable encoding : suppose a table contain male and female . So, we encode it into a numbers like for m - 0 , f - 1,
+- One- Hot encoding (Nominal) : south north , east, west are given 1,2,3,4 . But , in the seperate column for south wwe write 1 for its rows and remaining are 0 .
+
+2- Feature Transformation : using log , square root etc .to handle right or left skewed data .
+
+3- Feature Scalling : - suppose we have a table in which the entrys are 23, 45,67 ,12, 89 are the age so , we have to take them in a single scale like between 0 to 1.
+
+
+Feature engineering :
+
+we have to transform or create new feature , Suppose we have date 12/08/2005 to transform by making new features in table like day , month , year .
+Feature selection :- Selecting the most useful feature and removing the rest.
+
+Why is it important ?
+- Reduce noise and overfitting .
+- Speed up training .
+- improves model accuracy .
+- Makes model interpretation easier .

@@ -1,0 +1,43 @@
+What is Regression ?
+ - so, basically we have an data of input and output , on the basis of that pattern we have to predict the salary according to the age .
+ Definition - Regression is about finding patterns in numbers so we can make better predictions .
+
+ Linear Regression - 
+ - we have scattered data we have to make best fit line , and then we can simply predict any aged person salary.
+ Now, lets see how to create best fit line .
+  - so, it is a line basically -> eq. => y = mx + c , Which is equivalent to h0(x) = 0o + 01x
+                                                                                y  = c +  mx   => c = 0o , m = 01 .
+we have to find the perfect value of 0o and 01 .   
+- error or the difference between the actual data and the predicted line ,the sum of these error are called residual error .So, the bases concept is that we have a data which is obviously scattered have to to make lots of predicted lines and calculated residual error . And , consider the line which have min . of residual error .
+
+COST Function :-
+
+J(0o,01) = (sigma)1/2m(h0(x)^i-y^i)  , Tech. the cost Function come because of 0o and 01 , so what if we take multiple values of 0o and 01 so we get multiple values . So , the imp. point is we have to minimize the cost function by changing the value of cost function . 
+
+Now, the question is which 01 and 0o value we have to take ?
+ - GRADIENT DESCENT :-
+
+
+
+
+What is overfitting and what is underfitting ?
+- Training -> model perform better                            - Training -> Model perform is bad .
+- Testing -> model not perform good.(Low bias)                - Testing -> Model not perform good .(high bias)
+                                     (high variance)                                               (high variance)
+
+- Suppose , we have 3 model M1, M2, M3 :-
+                            Training - 92%      Training - 92%      Training - 68%  
+                            Testing - 64%       Testing - 90%       Testing  - 64%
+                            overfitting          perfect Model       underfitting
+                                             
+Hence, model should be low bias and low variance . If the model is not perfect then we have to use ridge and lasso Regression.
+simply we have to add lambda(slope)^2 . in the cost function. So , the line adjust it self .
+
+so , conclusion of linear regration :-
+ we have scattered data , we have equation h0 = 0o + 01x . Here h0 is the predicted value and y is the actual value . 
+now , we have to calculate the difference and the min. is the for best fit line .
+For every 01 and 0o calculate and draw a curve of gradent descent for it , for it took a 0o and 01 the the line will come now in the second step calculate by substrating the new line point by the previous or first which is considered as a main line . to get another 01. make a curve .
+Now , to find the curve declinemant we use convergens algorithm . we repeat converge algo. until we got smallest  .
+
+After traing the model we have to check the performance so , we have 2 methods r square and adjust r square .
+we prefer ARS over RS because suppose we have to predict the salary and if we have columns like sleep in our database then it just inc. r square value unneccesary which is not appropriate while ARS in which we can exclude the unneccesary columns for better score . 
